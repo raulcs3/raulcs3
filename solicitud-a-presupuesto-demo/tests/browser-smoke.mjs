@@ -64,7 +64,8 @@ try {
   const assistantRecord = await desktop.evaluate(() => JSON.parse(localStorage.getItem("climacontrol-demo-v1")).alerts[0]);
   assert.equal(assistantRecord.type, "Reparación");
   assert.equal(assistantRecord.area, "Montequinto");
-  assert.match(assistantRecord.model, /Sensira/);
+  assert.equal(assistantRecord.brand, "Daikin");
+  assert.equal(assistantRecord.model, "Sensira 35");
 
   const mobile = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, deviceScaleFactor: 1 });
   mobile.on("pageerror", error => errors.push("mobile: " + error.message));
