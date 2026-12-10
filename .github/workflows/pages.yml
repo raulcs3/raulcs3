@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - "solicitud-a-presupuesto-demo/public/**"
+      - "solicitud-a-presupuesto-demo/app.py"
+      - "solicitud-a-presupuesto-demo/tests/**"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 
@@ -31,6 +33,7 @@ jobs:
         run: |
           node --check solicitud-a-presupuesto-demo/public/site.js
           node --check solicitud-a-presupuesto-demo/public/demo.js
+          node --check solicitud-a-presupuesto-demo/public/climacontrol/app.js
       - name: Ejecutar pruebas del servidor local
         run: python -m unittest discover -s tests -v
         working-directory: solicitud-a-presupuesto-demo
