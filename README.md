@@ -8,7 +8,7 @@ Analizo procesos cotidianos y desarrollo herramientas sencillas para pequeños n
 **[Ver portfolio y demostraciones](https://raulcs3.github.io/raulcs3/)**
 
 - **Surco · recepción y seguimiento:** asistente guiado de muestra, lista de solicitudes, estados y borrador pendiente de revisión.
-- **ClimaControl · operaciones de climatización:** siguiente demo en desarrollo.
+- **ClimaControl · operaciones de climatización:** [probar el panel interactivo](https://raulcs3.github.io/raulcs3/climacontrol/).
 - **PIXEL AGENTS:** proyecto personal de agentes locales con Godot, Python y Ollama.
 
 ## Áreas de trabajo
