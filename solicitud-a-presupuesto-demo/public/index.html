@@ -3,100 +3,118 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f4efdf">
-  <meta name="description" content="Una demo sencilla para que pequeños negocios de servicios anoten consultas y recuerden el siguiente paso.">
-  <meta property="og:title" content="Surco — solicitudes a presupuesto, con más orden">
-  <meta property="og:description" content="Un prototipo sencillo para registrar llamadas y mensajes y llevar el seguimiento de presupuestos.">
-  <title>Surco — Solicitudes a presupuesto, con más orden</title>
+  <meta name="theme-color" content="#f6f4ee">
+  <meta name="description" content="Soluciones digitales, automatización y asistentes prácticos para pequeños negocios de Dos Hermanas, Sevilla y alrededores.">
+  <meta property="og:title" content="Raúl Corral · Soluciones digitales para negocios locales">
+  <meta property="og:description" content="Herramientas sencillas para ordenar consultas, avisos y tareas repetidas.">
+  <title>Raúl Corral · Soluciones digitales para negocios locales</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
   <header class="site-header">
-    <a class="brand" href="#inicio" aria-label="Surco, inicio"><span class="brand-mark">s.</span><span>surco<small>HERRAMIENTAS PARA EL TRABAJO REAL</small></span></a>
-    <nav aria-label="Navegación principal"><a href="#como-funciona">Cómo funciona</a><a href="#proyecto">El proyecto</a><a href="#vistas">Ver pantallas</a></nav>
-    <a class="header-link" href="https://github.com/raulcs3">Ver portfolio <span aria-hidden="true">↗</span></a>
+    <a class="brand" href="#inicio" aria-label="Raúl Corral, inicio"><span class="brand-mark">RC</span><span>Raúl Corral<small>SOLUCIONES DIGITALES · SEVILLA</small></span></a>
+    <nav class="desktop-nav" aria-label="Navegación principal">
+      <a href="#soluciones">Soluciones</a><a href="#demos">Demostraciones</a><a href="#sectores">Sectores</a><a href="#metodo">Cómo trabajo</a>
+    </nav>
+    <a class="header-cta" href="#contacto">Hablemos <span aria-hidden="true">↗</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú"><span></span><span></span></button>
   </header>
+  <nav id="mobile-menu" class="mobile-menu" aria-label="Navegación móvil" hidden>
+    <a href="#soluciones">Soluciones</a><a href="#demos">Demostraciones</a><a href="#sectores">Sectores</a><a href="#metodo">Cómo trabajo</a><a href="#contacto">Contacto</a>
+  </nav>
 
   <main id="contenido">
     <section class="hero" id="inicio">
       <div class="hero-copy">
-        <p class="eyebrow"><span></span> PARA NEGOCIOS DE SERVICIOS E INSTALACIONES</p>
-        <h1>Que ninguna consulta se quede <em>en una libreta.</em></h1>
-        <p class="hero-lede">Una forma sencilla de anotar llamadas y mensajes, saber qué presupuesto está pendiente y recordar el siguiente paso.</p>
+        <p class="eyebrow"><span class="eyebrow-dot"></span> PARA PEQUEÑOS NEGOCIOS DE DOS HERMANAS Y SEVILLA</p>
+        <h1>Menos tareas repetidas.<br><em>Más trabajo bajo control.</em></h1>
+        <p class="hero-lede">Analizo cómo funciona tu negocio y construyo herramientas digitales sencillas para ordenar consultas, avisos y tareas del día a día.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="demo.html">Ver la demo <span aria-hidden="true">→</span></a>
-          <a class="quiet-link" href="#como-funciona">Así funciona</a>\n          <a class="quiet-link" href="demo.html#assistant">Probar asistente</a>
+          <a class="button button-primary" href="#demos">Ver demostraciones <span aria-hidden="true">↓</span></a>
+          <a class="quiet-link" href="#contacto">Contar un problema</a>
         </div>
-        <p class="hero-caveat">Demo pública interactiva: prueba cómo una consulta se convierte en seguimiento, sin conexiones externas.</p>
+        <p class="hero-note">Soluciones a medida. Datos protegidos. Sin prometer automatizaciones que aún no existen.</p>
       </div>
-      <figure class="hero-photo">
-        <img src="https://images.pexels.com/photos/3811832/pexels-photo-3811832.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Profesional trabajando en un taller con herramientas" fetchpriority="high">
-        <figcaption><span>Negocios reales, herramientas sencillas.</span><a href="https://www.pexels.com/photo/photo-of-man-standing-inside-his-workshop-3811832/" target="_blank" rel="noreferrer">Foto de Andrea Piacquadio · Pexels</a></figcaption>
-        <span class="photo-stamp" aria-hidden="true">OFICIO<br>Y ORDEN</span>
+      <figure class="hero-product">
+        <div class="product-window">
+          <div class="window-bar"><span class="window-dots"><i></i><i></i><i></i></span><span>SURCO · DEMO INTERACTIVA</span><span>•••</span></div>
+          <img src="images/demo-01-lista.svg" alt="Interfaz de Surco en una pantalla de ordenador y un smartphone, con consultas ficticias y su seguimiento">
+        </div>
+        <figcaption><span>Una muestra del producto, no una foto de stock.</span><a href="demo.html">Probar Surco ↗</a></figcaption>
+        <span class="hero-stamp">HECHO<br>PARA EL<br>TRABAJO REAL</span>
       </figure>
     </section>
 
-    <section class="how-section" id="como-funciona">
-      <div class="section-label"><span>01</span> UN FLUJO SENCILLO</div>
-      <div class="how-heading"><h2>De la primera llamada<br>a un siguiente paso claro.</h2><p>Sin aprender un sistema complicado. Apunta lo importante y sigue con tu trabajo.</p></div>
-      <div class="steps">
-        <article class="step"><span class="step-number">01</span><h3>Anota la consulta</h3><p>Quién llamó, qué necesita y en qué zona.</p></article>
-        <article class="step"><span class="step-number">02</span><h3>Mira lo pendiente</h3><p>Encuentra en un momento a quién tienes que responder.</p></article>
-        <article class="step"><span class="step-number">03</span><h3>Deja apuntado qué sigue</h3><p>Una nota o una fecha para retomar el presupuesto.</p></article>
+    <section class="local-strip" aria-label="Ámbito de trabajo">
+      <span>Dos Hermanas</span><i></i><span>Montequinto</span><i></i><span>Sevilla</span><i></i><span>Alrededores</span>
+    </section>
+
+    <section class="section solutions-section" id="soluciones">
+      <div class="section-heading">
+        <p class="eyebrow">QUÉ PUEDO RESOLVER</p>
+        <h2>Tecnología aplicada<br>a problemas cotidianos.</h2>
+        <p>No empiezo por elegir una herramienta. Primero entiendo qué se repite, qué se pierde y qué le quita tiempo al equipo.</p>
+      </div>
+      <div class="solution-grid">
+        <article class="solution-card"><span class="solution-number">01</span><div class="solution-icon" aria-hidden="true">↻</div><h3>Automatización de procesos</h3><p>Registro de solicitudes, avisos, recordatorios, seguimiento de presupuestos e informes sencillos.</p><span class="solution-example">Menos copiar datos. Menos seguimientos olvidados.</span></article>
+        <article class="solution-card"><span class="solution-number">02</span><div class="solution-icon" aria-hidden="true">✳</div><h3>Asistentes prácticos</h3><p>Chatbots web para preguntas frecuentes y asistentes que recopilan los datos iniciales de una consulta.</p><span class="solution-example">Respuestas orientativas; las decisiones siguen en manos de una persona.</span></article>
+        <article class="solution-card"><span class="solution-number">03</span><div class="solution-icon" aria-hidden="true">▤</div><h3>Gestión sencilla</h3><p>Paneles de clientes, presupuestos, instalaciones, partes de trabajo e historial de intervenciones.</p><span class="solution-example">La información importante, en un sitio claro.</span></article>
+        <article class="solution-card"><span class="solution-number">04</span><div class="solution-icon" aria-hidden="true">⌂</div><h3>Presencia digital útil</h3><p>Webs adaptadas a móvil, formularios claros, catálogos digitales e integración de contacto.</p><span class="solution-example">Diseñada para ayudar al cliente a dar el siguiente paso.</span></article>
       </div>
     </section>
 
-    <section class="project-section" id="proyecto">
-      <div class="project-copy">
-        <div class="section-label section-label-light"><span>02</span> PROYECTO EN CURSO</div>
-        <p class="project-kicker">SOLICITUD A PRESUPUESTO</p>
-        <h2>El trabajo sigue.<br><em>El seguimiento también.</em></h2>
-        <p>Estoy probando una recepción sencilla para pequeños negocios de reformas, instalaciones y mantenimiento: orientar una consulta, registrarla, preparar una respuesta y dejar claro quién debe hacer qué después.</p>
-        <a class="button button-paper" href="demo.html">Abrir la demostración <span aria-hidden="true">→</span></a>
-        <p class="project-note">Todavía no es un servicio para clientes. No uses datos reales.</p>
+    <section class="demos-section" id="demos">
+      <div class="section-heading section-heading-light">
+        <p class="eyebrow">PRODUCTOS DEMOSTRATIVOS</p>
+        <h2>Se entiende mejor<br>cuando se puede probar.</h2>
+        <p>Prototipos interactivos con datos ficticios. Sirven para hablar de procesos y decidir qué merece la pena construir.</p>
       </div>
-      <div class="project-preview" aria-label="Vista de ejemplo de una lista sencilla de solicitudes">
-        <div class="preview-top"><span>EL TALLER · DEMO</span><span>HOY</span></div>
-        <div class="preview-title">Lo que tienes pendiente</div>
-        <div class="preview-count"><strong>04</strong><span>consultas por revisar</span></div>
-        <div class="preview-row"><span class="row-letter">M</span><span><b>María López</b><small>Fontanería · Bellavista</small></span><i>POR REVISAR</i></div>
-        <div class="preview-row"><span class="row-letter row-letter-rust">J</span><span><b>Javier Ruiz</b><small>Reforma · Dos Hermanas</small></span><i class="sent">PRESUPUESTO</i></div>
-        <div class="preview-row"><span class="row-letter row-letter-olive">A</span><span><b>Ana Martín</b><small>Electricidad · Sevilla</small></span><i>POR REVISAR</i></div>
-        <div class="preview-foot">NOMBRES Y SOLICITUDES INVENTADOS</div>
+      <div class="demo-grid">
+        <article class="demo-card demo-card-feature">
+          <a class="demo-image" href="demo.html" aria-label="Abrir demo Surco"><img src="images/demo-02-apuntar-consulta.svg" alt="Mockup de Surco en ordenador y móvil mostrando cómo anotar una consulta"></a>
+          <div class="demo-card-copy"><div class="demo-meta"><span>RECEPCIÓN Y SEGUIMIENTO</span><span class="demo-live">DEMO DISPONIBLE</span></div><h3>Surco</h3><p>Una consulta llega por teléfono o mensaje. El asistente guiado recoge los datos ficticios, prepara un borrador y deja el siguiente paso en una lista.</p><a class="text-link" href="demo.html">Probar la demo interactiva <span aria-hidden="true">→</span></a></div>
+        </article>
+        <article class="demo-card">
+          <div class="demo-image demo-image-climate" aria-hidden="true"><div class="mini-dashboard"><div><b>ClimaControl</b><span>AVISOS DE HOY</span></div><strong>12</strong><small>5 por asignar · 3 mantenimientos</small><hr><span>● Nuevo&nbsp;&nbsp; ○ Programado&nbsp;&nbsp; ◷ En ejecución</span></div></div>
+          <div class="demo-card-copy"><div class="demo-meta"><span>OPERACIONES DE CLIMATIZACIÓN</span><span class="demo-progress">EN DESARROLLO</span></div><h3>ClimaControl</h3><p>Panel demostrativo para ordenar avisos, instalaciones y mantenimientos de una empresa de climatización local.</p><span class="text-link text-link-muted">Siguiente demo del portfolio</span></div>
+        </article>
       </div>
     </section>
 
-    <section class="gallery-section" id="vistas">
-      <div class="gallery-heading">
-        <div><p class="section-label"><span>03</span> LA DEMO EN ORDENADOR Y MÓVIL</p><h2>Tres pasos. Sin perderse.</h2></div>
-        <p>Las pantallas muestran el mismo flujo en dos tamaños: revisar consultas, apuntar una nueva y dejar un recordatorio.</p>
+    <section class="sectors-section section" id="sectores">
+      <div class="section-heading">
+        <p class="eyebrow">SECTORES CERCANOS</p><h2>El proceso cambia.<br>El problema se parece.</h2>
+        <p>Empiezo por negocios donde cada aviso, visita y presupuesto importa.</p>
       </div>
-      <div class="gallery-grid">
-        <figure class="gallery-card"><img src="images/demo-01-lista.svg" alt="Lista de solicitudes ficticias vista en pantalla de ordenador y smartphone" loading="lazy"><figcaption><span>01</span><div><strong>Ver lo pendiente</strong><small>Una lista corta con el estado a la vista.</small></div></figcaption></figure>
-        <figure class="gallery-card"><img src="images/demo-02-apuntar-consulta.svg" alt="Formulario para apuntar una consulta mostrado en ordenador y smartphone" loading="lazy"><figcaption><span>02</span><div><strong>Apuntar una consulta</strong><small>Nombre, trabajo, zona y una nota.</small></div></figcaption></figure>
-        <figure class="gallery-card"><img src="images/demo-03-seguimiento.svg" alt="Ficha de seguimiento con estado, fecha y nota en ordenador y smartphone" loading="lazy"><figcaption><span>03</span><div><strong>Recordar el siguiente paso</strong><small>Estado, fecha y nota para uso interno.</small></div></figcaption></figure>
+      <div class="sector-list">
+        <span>Climatización e instalaciones</span><span>Electricidad y fontanería</span><span>Reformas y mantenimiento</span><span>Talleres mecánicos</span><span>Empresas de limpieza</span><span>Comercios locales</span>
       </div>
-      <p class="gallery-note">Mockups de la interfaz; datos ficticios. La demo se ejecuta en el navegador.</p>
     </section>
 
-    <section class="honesty-section">
-      <div class="honesty-mark" aria-hidden="true">✳</div>
-      <div><p class="eyebrow">TRANSPARENCIA</p><h2>Una demo para aprender<br>con negocios reales.</h2></div>
-      <p>El asistente de muestra convierte una consulta en una ficha y prepara un borrador para revisión humana. Es una simulación local: no usa IA ni conecta WhatsApp, correo u otros servicios. No introduzcas datos reales.</p>
+    <section class="process-section" id="metodo">
+      <div class="process-inner">
+        <div class="section-heading"><p class="eyebrow">CÓMO TRABAJO</p><h2>Primero el proceso.<br>Después la tecnología.</h2><p>Una solución pequeña y útil vale más que una lista de funciones que nadie acaba usando.</p></div>
+        <ol class="process-list">
+          <li><span>01</span><div><h3>Escuchar y observar</h3><p>Entender cómo llegan las solicitudes y dónde se atascan.</p></div></li>
+          <li><span>02</span><div><h3>Proponer un flujo claro</h3><p>Dibujar los pasos y acordar qué debería hacer una persona o una automatización.</p></div></li>
+          <li><span>03</span><div><h3>Crear un prototipo</h3><p>Probarlo con ejemplos ficticios antes de conectar sistemas o tratar datos reales.</p></div></li>
+          <li><span>04</span><div><h3>Validar y mejorar</h3><p>Decidir qué integrar, cuánto cuesta mantenerlo y quién lo va a utilizar.</p></div></li>
+        </ol>
+      </div>
     </section>
 
-    <section class="contact-section">
-      <div><p class="eyebrow">¿TRABAJAS EN UN NEGOCIO DE SERVICIOS?</p><h2>Cuéntame cómo llevas<br>tus presupuestos.</h2></div>
-      <div class="contact-action"><p>Me interesa conocer el proceso actual antes de añadir más funciones.</p><a class="button button-primary" href="https://linkedin.com/in/raúl-corral-sánchez-152218161/" target="_blank" rel="noreferrer">Hablemos por LinkedIn <span aria-hidden="true">↗</span></a></div>
+    <section class="contact-section" id="contacto">
+      <div><p class="eyebrow">¿TIENES UN PROCESO QUE TE QUITA TIEMPO?</p><h2>Cuéntame qué pasa<br>en tu negocio.</h2></div>
+      <div class="contact-action"><p>Podemos revisar un caso concreto de Dos Hermanas, Sevilla o alrededores. Sin compromiso y sin empezar hablando de herramientas.</p><a class="button button-primary" href="mailto:raulmovil24@gmail.com?subject=Consulta%20sobre%20automatizaci%C3%B3n">Escribir por email <span aria-hidden="true">↗</span></a><a class="contact-link" href="https://linkedin.com/in/raúl-corral-sánchez-152218161/" target="_blank" rel="noreferrer">También en LinkedIn</a></div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <a class="brand footer-brand" href="#inicio"><span class="brand-mark">s.</span><span>surco<small>SEVILLA · ESPAÑA</small></span></a>
-    <span>Un proyecto independiente · Demo con datos ficticios</span>
+    <a class="brand footer-brand" href="#inicio"><span class="brand-mark">RC</span><span>Raúl Corral<small>DOS HERMANAS · SEVILLA</small></span></a>
+    <span>Portfolio independiente · Demostraciones con datos ficticios</span>
     <a href="#inicio">Volver arriba ↑</a>
   </footer>
 </body>
 </html>
-
