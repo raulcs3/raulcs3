@@ -1,40 +1,27 @@
-<div align="center">
+# Surco · recepción y seguimiento
 
-# Solicitud a presupuesto
+Surco es una demo interactiva de un flujo cotidiano para pequeños negocios: recibir una consulta, registrar los datos, preparar una respuesta y recordar el siguiente paso.
 
-**Cada solicitud, en su sitio.** Una demo interactiva de recepción y seguimiento para pequeños negocios de servicios e instalaciones.
+**[Abrir portfolio y probar Surco](https://raulcs3.github.io/raulcs3/)** · [Código de la demo](https://github.com/raulcs3/raulcs3/tree/main/solicitud-a-presupuesto-demo)
 
-<p align="center">
-  <img src="public/images/demo-01-lista.svg" alt="Lista de consultas ficticias en PC y móvil" width="32%">
-  <img src="public/images/demo-02-apuntar-consulta.svg" alt="Formulario de consulta en PC y móvil" width="32%">
-  <img src="public/images/demo-03-seguimiento.svg" alt="Ficha de seguimiento en PC y móvil" width="32%">
-</p>
+## Qué incluye
 
-<p align="center"><sub>La misma demo en tres momentos: revisar, apuntar y hacer seguimiento.</sub></p>
+- Lista de consultas ficticias con búsqueda, filtros y estados.
+- Fichas con notas e historial.
+- Asistente guiado que convierte respuestas ficticias en una nueva solicitud.
+- Borrador de respuesta que requiere revisión humana.
+- Persistencia local en el navegador; no se envían datos a ningún servicio.
 
-**[Probar demo interactiva](https://raulcs3.github.io/raulcs3/)** · [Volver al perfil](https://github.com/raulcs3)
+El asistente es una simulación basada en reglas: no usa un modelo de IA ni se conecta a WhatsApp, correo o CRM. No introduzcas datos reales.
 
-*Proyecto demostrativo con nombres y datos inventados. No es un caso de cliente ni un servicio comercial.*
+## Abrir localmente
 
-</div>
+Requiere Python 3.9 o posterior, sin paquetes adicionales:
 
-## Qué problema explora
+```powershell
+python app.py
+```
 
-Una llamada o un mensaje puede quedarse en una libreta, una conversación o en la memoria. Esta demo muestra una forma sencilla de apuntar la consulta, ver qué presupuesto falta y dejar anotado qué toca después.
+Abre <http://127.0.0.1:8000> para ver el portfolio y <http://127.0.0.1:8000/demo.html> para probar Surco. Detén el servidor con `Ctrl+C`.
 
-## Recorrido
-
-1. Revisa las solicitudes ficticias y busca por nombre o trabajo.
-2. Pulsa **Apuntar una consulta** para añadir un ejemplo.
-3. Abre una ficha para cambiar su estado, fecha o nota.
-4. Usa **Restablecer ejemplo** para volver a los datos iniciales.
-
-## Privacidad y alcance
-
-La versión pública funciona solo en el navegador: los cambios quedan en el almacenamiento local de ese dispositivo y no se envían a ningún servidor. Usa exclusivamente información inventada. No conecta con WhatsApp, correo, CRM ni servicios externos. La demo no está preparada para clientes ni para datos reales.
-
-La versión local con servidor Python sigue disponible para desarrollo. Para instrucciones y comprobaciones técnicas, consulta [docs/](docs/).
-
-## Tecnologías
-
-HTML semántico, CSS adaptable y JavaScript sin dependencias. El asistente es una simulación guiada; no usa un modelo de IA ni envía mensajes. La publicación estática utiliza GitHub Pages y GitHub Actions.
+La versión pública estática se publica en GitHub Pages; el servidor local de Python no se despliega.
