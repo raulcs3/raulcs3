@@ -27,6 +27,13 @@ jobs:
     steps:
       - name: Descargar el repositorio
         uses: actions/checkout@v4
+      - name: Comprobar JavaScript
+        run: |
+          node --check solicitud-a-presupuesto-demo/public/site.js
+          node --check solicitud-a-presupuesto-demo/public/demo.js
+      - name: Ejecutar pruebas del servidor local
+        run: python -m unittest discover -s tests -v
+        working-directory: solicitud-a-presupuesto-demo
       - name: Preparar GitHub Pages
         uses: actions/configure-pages@v5
         with:
