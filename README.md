@@ -1,7 +1,7 @@
 <h1 align="center">Raúl Corral Sánchez</h1>
-<p align="center"><strong>Soporte IT · Cloud Azure · Automatización con Python e IA local</strong></p>
+<p align="center"><strong>Soporte IT · Cloud Azure · Python e IA local</strong></p>
 
-Perfil técnico orientado a resolver problemas de usuarios y sistemas. En mis proyectos aplico desarrollo web, Python y herramientas de IA local para convertir ideas en prototipos que se pueden probar y revisar.
+Perfil técnico orientado a resolver problemas de usuarios y sistemas. En mis proyectos aplico Python, desarrollo web y herramientas de IA local para convertir ideas en prototipos que se pueden probar y revisar.
 
 ## Proyectos
 
@@ -13,9 +13,19 @@ Oficina virtual 3D para agentes locales de investigación y creación de conteni
 
 ### Solicitud a presupuesto · Demo local
 
-Prototipo para registrar consultas, ordenar su estado y planificar el seguimiento de pequeños negocios de servicios. Está construido con Python, HTML, CSS y JavaScript, y utiliza datos ficticios.
-
-[Ver código e instrucciones](https://github.com/raulcs3/raulcs3/tree/main/solicitud-a-presupuesto-demo) · **Sin despliegue ni integraciones externas.**
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <p>Un prototipo para que pequeños negocios de servicios e instalaciones anoten llamadas y mensajes, revisen presupuestos pendientes y recuerden el siguiente paso.</p>
+      <p><strong>Estado:</strong> demo local con datos ficticios; no se conecta a WhatsApp, correo ni CRM.</p>
+      <p><a href="https://github.com/raulcs3/raulcs3/tree/main/solicitud-a-presupuesto-demo">Ver código e instrucciones</a></p>
+    </td>
+    <td width="42%" valign="top">
+      <a href="https://www.pexels.com/photo/photo-of-man-standing-inside-his-workshop-3811832/"><img src="https://images.pexels.com/photos/3811832/pexels-photo-3811832.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1000" alt="Profesional trabajando en un taller con herramientas" width="100%"></a>
+      <sub>Foto de archivo de Andrea Piacquadio en Pexels; no representa a un cliente.</sub>
+    </td>
+  </tr>
+</table>
 
 ## Tecnologías
 
