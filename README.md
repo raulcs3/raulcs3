@@ -8,3 +8,11 @@ Ahora mismo estoy evolucionando el prototipo hacia una plataforma local-first pa
 <strong>Stack actual:</strong> Godot · GDScript · Python · Ollama · HTML · CSS · JavaScript
 
 <a href="https://linkedin.com/in/raúl-corral-sánchez-152218161/">LinkedIn</a>
+
+## Otra exploración: Solicitud a presupuesto
+
+He construido una demo local en Python, HTML, CSS y JavaScript para explorar cómo un pequeño negocio puede registrar consultas, ordenar su estado y anotar el siguiente paso. Solo utiliza datos ficticios.
+
+Es un prototipo conceptual, no un proyecto de cliente ni un servicio desplegado. No envía correos ni conecta herramientas externas.
+
+**[Código e instrucciones](https://github.com/raulcs3/raulcs3/tree/main/solicitud-a-presupuesto-demo).**
