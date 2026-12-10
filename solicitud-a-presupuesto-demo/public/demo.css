@@ -159,3 +159,7 @@ main { width: min(1060px, calc(100% - 44px)); margin: auto; }
   .footer p { order: 3; width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; } }
+
+.list-foot { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
+#reset-demo { padding: 5px 8px; border: 1px solid var(--line); color: var(--muted); background: transparent; font-size: 10px; }
+#reset-demo:hover { border-color: var(--olive); color: var(--olive); }
