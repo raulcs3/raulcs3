@@ -4,7 +4,13 @@
 
 **Cada solicitud, en su sitio.** Una demo local para que pequeños negocios de servicios e instalaciones anoten consultas y recuerden el siguiente paso.
 
-![Vista conceptual de la demo Solicitud a presupuesto en ordenador y móvil](docs/portfolio-preview.svg)
+<p align="center">
+  <img src="public/images/demo-01-lista.svg" alt="Lista de consultas ficticias en PC y móvil" width="32%">
+  <img src="public/images/demo-02-apuntar-consulta.svg" alt="Formulario de consulta en PC y móvil" width="32%">
+  <img src="public/images/demo-03-seguimiento.svg" alt="Ficha de seguimiento en PC y móvil" width="32%">
+</p>
+
+<p align="center"><sub>La misma demo en tres momentos: revisar, apuntar y hacer seguimiento.</sub></p>
 
 *Proyecto demostrativo con interfaz y datos ficticios. No es un caso de cliente ni una plataforma desplegada.*
 
@@ -41,7 +47,7 @@ Abre <http://127.0.0.1:8000> para ver la presentación del proyecto y <http://12
 - Panel con búsqueda y tres estados sencillos: Por revisar, Presupuesto enviado y Cerrada.
 - Ficha con notas internas, fecha de seguimiento e historial de estados.
 - Registros semilla ficticios y persistencia local en JSON.
-- Mockups e interacciones de presentación construidos con HTML, CSS y JavaScript.
+- Tres mockups de la demo en ordenador y móvil, junto a la presentación web.
 
 ## Tecnologías y estructura
 
@@ -51,7 +57,7 @@ Abre <http://127.0.0.1:8000> para ver la presentación del proyecto y <http://12
 - `public/index.html`, `public/styles.css`, `public/site.js` — portada de portfolio.
 - `public/demo.html`, `public/demo.css`, `public/demo.js` — producto demostrativo.
 - `tests/test_app.py` — pruebas automatizadas.
-- `docs/portfolio-preview.svg` — portada visual del proyecto para este README.
+- `public/images/` — tres vistas de la demo en ordenador y móvil.
 
 ## Comprobaciones
 
