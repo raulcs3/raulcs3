@@ -46,6 +46,7 @@ try {
   await desktop.locator('[data-open-client="c1"]').click();
   await desktop.locator('#modal [data-open-alert]').first().click();
   assert.equal(await desktop.locator("#modal h2").innerText(), "Lucía Gómez (ejemplo)", "La ficha de cliente debe abrir sus avisos");
+  await desktop.locator("#modal .close-modal").click();
 
   await desktop.locator('.nav-item[data-view="assistant"]').click();
   await desktop.locator('#chat-controls [data-chat-choice="Reparación"]').click();
