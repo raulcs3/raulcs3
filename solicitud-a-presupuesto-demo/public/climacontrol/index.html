@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172d2a">
+  <meta name="description" content="Demo ficticia de gestión de avisos, instalaciones y mantenimientos para una empresa de climatización.">
+  <title>ClimaControl · Demo de operaciones</title>
+  <link rel="stylesheet" href="app.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div id="mobile-scrim" class="mobile-scrim"></div>
+  <aside class="sidebar" id="sidebar" aria-label="Navegación ClimaControl">
+    <a class="brand" href="../index.html"><span class="brand-mark">CC</span><span>ClimaControl<small>OPERACIONES · DEMO</small></span></a>
+    <div class="company-switch"><span class="company-avatar">FR</span><span><b>Frío del Sur</b><small>Empresa de ejemplo</small></span><span class="switch-arrow">⌄</span></div>
+    <p class="nav-caption">ESPACIO DE TRABAJO</p>
+    <nav class="side-nav">
+      <button class="nav-item active" data-view="dashboard"><span>▦</span> Resumen</button>
+      <button class="nav-item" data-view="alerts"><span>◉</span> Avisos <b id="nav-alert-count" class="nav-count">—</b></button>
+      <button class="nav-item" data-view="installations"><span>⌂</span> Instalaciones</button>
+      <button class="nav-item" data-view="maintenance"><span>◷</span> Mantenimientos</button>
+      <button class="nav-item" data-view="budgets"><span>€</span> Presupuestos</button>
+      <button class="nav-item" data-view="clients"><span>♙</span> Clientes</button>
+      <button class="nav-item" data-view="calendar"><span>▣</span> Calendario</button>
+    </nav>
+    <p class="nav-caption assistant-caption">ASISTENCIA</p>
+    <nav class="side-nav"><button class="nav-item" data-view="assistant"><span>✳</span> Asistente de recepción</button></nav>
+    <div class="sidebar-bottom">
+      <span class="privacy-lock">●</span><div><b>Datos de demostración</b><small>Solo en este navegador</small></div>
+      <button id="reset-demo" type="button" title="Restablecer datos de ejemplo" aria-label="Restablecer datos de ejemplo">↻</button>
+    </div>
+  </aside>
+
+  <div class="main-shell">
+    <header class="topbar">
+      <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <div class="page-heading"><span>FRÍO DEL SUR <i>·</i> DOS HERMANAS</span><h1 id="page-title">Resumen</h1></div>
+      <div class="top-actions">
+        <label class="global-search"><span aria-hidden="true">⌕</span><input id="global-search" type="search" placeholder="Buscar" aria-label="Buscar en la vista actual"></label>
+        <button id="assistant-shortcut" class="assistant-shortcut" type="button">✳ <span>Probar asistente</span></button>
+        <button id="new-alert" class="new-alert-button" type="button"><span>＋</span> Nuevo aviso</button>
+      </div>
+    </header>
+    <main id="app-main" class="app-main"></main>
+    <footer class="app-footer"><span>ClimaControl · prototipo de operaciones</span><span>Datos inventados · No gestiona trabajos reales</span></footer>
+  </div>
+
+  <dialog id="modal" class="modal"></dialog>
+</body>
+</html>
