@@ -1,18 +1,28 @@
 <h1 align="center">Raúl Corral Sánchez</h1>
-<p align="center"><strong>Administrador cloud y desarrollador de software</strong></p>
+<p align="center"><strong>Soporte IT · Cloud Azure · Automatización con Python e IA local</strong></p>
 
-Estoy desarrollando <strong>PIXEL AGENTS</strong>: una oficina virtual 3D en Godot conectada a un backend local en Python y Ollama.
+Perfil técnico orientado a resolver problemas de usuarios y sistemas. En mis proyectos aplico desarrollo web, Python y herramientas de IA local para convertir ideas en prototipos que se pueden probar y revisar.
 
-Ahora mismo estoy evolucionando el prototipo hacia una plataforma local-first para crear y supervisar agentes de IA. El proyecto sigue en desarrollo; anunciaré aquí una versión de prueba pública cuando esté lista.
+## Proyectos
 
-<strong>Stack actual:</strong> Godot · GDScript · Python · Ollama · HTML · CSS · JavaScript
+### PIXEL AGENTS · En desarrollo
+
+Oficina virtual 3D para agentes locales de investigación y creación de contenido sobre criptomonedas. Combina Godot, Python y Ollama; incluye propuestas de cambios de código que una persona revisa antes de aplicarlas.
+
+[Ver repositorio y avances](https://github.com/raulcs3/pixel-agents)
+
+### Solicitud a presupuesto · Demo local
+
+Prototipo para registrar consultas, ordenar su estado y planificar el seguimiento de pequeños negocios de servicios. Está construido con Python, HTML, CSS y JavaScript, y utiliza datos ficticios.
+
+[Ver código e instrucciones](https://github.com/raulcs3/raulcs3/tree/main/solicitud-a-presupuesto-demo) · **Sin despliegue ni integraciones externas.**
+
+## Tecnologías
+
+**Cloud y soporte:** Azure · soporte técnico IT · sistemas microinformáticos y redes  
+**Desarrollo:** Python · HTML · CSS · JavaScript  
+**IA local y 3D:** Ollama · Godot · GDScript
+
+## Contacto
 
 <a href="https://linkedin.com/in/raúl-corral-sánchez-152218161/">LinkedIn</a>
-
-## Otra exploración: Solicitud a presupuesto
-
-He construido una demo local en Python, HTML, CSS y JavaScript para explorar cómo un pequeño negocio puede registrar consultas, ordenar su estado y anotar el siguiente paso. Solo utiliza datos ficticios.
-
-Es un prototipo conceptual, no un proyecto de cliente ni un servicio desplegado. No envía correos ni conecta herramientas externas.
-
-**[Código e instrucciones](https://github.com/raulcs3/raulcs3/tree/main/solicitud-a-presupuesto-demo).**
