@@ -13,7 +13,7 @@
   <a class="skip-link" href="#panel">Saltar a las solicitudes</a>
   <header class="topbar">
     <a class="brand" href="index.html" aria-label="Surco, volver a la portada"><span class="brand-mark">s.</span><span>surco<small>HERRAMIENTAS PARA EL TRABAJO REAL</small></span></a>
-    <nav aria-label="Navegación principal"><a href="index.html">Inicio</a><a href="#panel">Solicitudes</a></nav>
+    <nav aria-label="Navegación principal"><a href="index.html">Inicio</a><a href="#assistant">Asistente</a><a href="#panel">Solicitudes</a></nav>
     <span class="demo-label"><i aria-hidden="true"></i> DEMO PÚBLICA · SOLO EN TU NAVEGADOR</span>
   </header>
 
@@ -37,7 +37,34 @@
       </aside>
     </section>
 
-    <section id="capture-panel" class="capture-panel" hidden aria-labelledby="capture-title">
+
+    <section class="assistant-section" id="assistant" aria-labelledby="assistant-title">
+      <div class="assistant-intro">
+        <p class="eyebrow"><span class="eyebrow-rule"></span> RECEPCIÓN Y SEGUIMIENTO</p>
+        <h2 id="assistant-title">De una consulta a un siguiente paso.</h2>
+        <p>Prueba el recorrido como lo viviría un cliente. El asistente recoge lo básico, crea una tarea de seguimiento y prepara una respuesta para que una persona la revise.</p>
+        <ol class="automation-steps">
+          <li><span>01</span><div><strong>Recoge</strong><small>Trabajo, zona y necesidad.</small></div></li>
+          <li><span>02</span><div><strong>Ordena</strong><small>Añade la consulta a la lista.</small></div></li>
+          <li><span>03</span><div><strong>Prepara</strong><small>Deja un borrador, sin enviarlo.</small></div></li>
+        </ol>
+        <p class="assistant-disclaimer">Simulación con respuestas guiadas. No usa IA, no conecta WhatsApp y no envía mensajes. Usa solo datos inventados.</p>
+      </div>
+      <section class="assistant-card" aria-label="Asistente de demostración">
+        <header class="assistant-card-head"><span class="assistant-avatar" aria-hidden="true">s.</span><span><strong>Asistente de Surco</strong><small>DEMO · SIN CONEXIONES EXTERNAS</small></span><i aria-hidden="true"></i></header>
+        <div id="assistant-chat" class="assistant-chat" role="log" aria-live="polite" aria-label="Conversación de ejemplo">
+          <p class="chat-bubble assistant-bubble">Hola. Te ayudo a ordenar una consulta de ejemplo. ¿Qué trabajo necesita?</p>
+        </div>
+        <div id="assistant-options" class="assistant-options" aria-label="Respuestas rápidas"></div>
+        <form id="assistant-form" class="assistant-form" hidden>
+          <label id="assistant-label" for="assistant-input"></label>
+          <div class="assistant-input-row"><input id="assistant-input" autocomplete="off" required><button type="submit" aria-label="Enviar respuesta">→</button></div>
+          <small id="assistant-hint"></small>
+        </form>
+        <div id="assistant-result" class="assistant-result" hidden></div>
+      </section>
+    </section>
+\n    <section id="capture-panel" class="capture-panel" hidden aria-labelledby="capture-title">
       <div class="capture-heading">
         <div><p class="eyebrow">AÑADIR A LA LISTA</p><h2 id="capture-title">Apunta lo importante.</h2></div>
         <button id="close-form" class="close-button" type="button" aria-label="Cerrar formulario">×</button>
