@@ -2,7 +2,7 @@
 
 # Solicitud a presupuesto
 
-**Cada solicitud, en su sitio.** Una demo de seguimiento comercial para pequeños negocios de servicios e instalaciones.
+**Cada solicitud, en su sitio.** Una demo local para que pequeños negocios de servicios e instalaciones anoten consultas y recuerden el siguiente paso.
 
 ![Vista conceptual de la demo Solicitud a presupuesto en ordenador y móvil](docs/portfolio-preview.svg)
 
@@ -14,14 +14,14 @@
 
 ## Qué problema explora
 
-Las consultas de una empresa pueden llegar por distintos canales y quedarse repartidas entre mensajes, notas y hojas. Esta demo muestra una forma sencilla de registrar cada solicitud, saber en qué estado está y anotar el siguiente paso.
+Una llamada o un mensaje puede quedarse en una libreta, una conversación o en la memoria. Esta demo muestra una forma sencilla de apuntar la consulta, ver qué presupuesto falta y dejar anotado qué toca después.
 
 ## Recorrido de la demo
 
-1. Rellena el formulario de ejemplo con datos inventados.
-2. Encuentra la solicitud en el panel y filtra por servicio o estado.
-3. Abre su ficha para cambiar el estado, dejar una nota o apuntar una fecha de seguimiento.
-4. Comprueba el historial de cambios.
+1. Pulsa **Apuntar una consulta** y registra una llamada o mensaje de ejemplo.
+2. Encuéntrala en la lista, buscando por nombre o trabajo.
+3. Abre su ficha para marcar si está por revisar, si ya se envió el presupuesto o si se cerró.
+4. Anota una nota o una fecha para retomarla.
 
 La respuesta confirma la recepción de la solicitud de prueba; no ofrece precio, diagnóstico, disponibilidad ni plazo. La clasificación, el seguimiento y cualquier respuesta comercial quedan en manos de una persona.
 
@@ -33,12 +33,12 @@ Requisitos: Python 3.9 o posterior. El proyecto no necesita paquetes de terceros
 python app.py
 ```
 
-Abre <http://127.0.0.1:8000>. La portada comercial presenta ocho áreas de servicio; la demo interactiva está en <http://127.0.0.1:8000/demo.html>. El servidor escucha en el propio equipo. Deténlo con `Ctrl+C`.
+Abre <http://127.0.0.1:8000> para ver la presentación del proyecto y <http://127.0.0.1:8000/demo.html> para probar el panel de seguimiento. El servidor escucha en el propio equipo. Deténlo con `Ctrl+C`.
 
 ## Qué incluye
 
 - Formulario adaptable con validación en navegador y servidor.
-- Panel con búsqueda, filtros y cinco estados: Nueva, En revisión, Presupuesto enviado, Ganada y Cerrada.
+- Panel con búsqueda y tres estados sencillos: Por revisar, Presupuesto enviado y Cerrada.
 - Ficha con notas internas, fecha de seguimiento e historial de estados.
 - Registros semilla ficticios y persistencia local en JSON.
 - Mockups e interacciones de presentación construidos con HTML, CSS y JavaScript.
@@ -62,7 +62,7 @@ node --check public/site.js
 node --check public/demo.js
 ```
 
-Las pruebas cubren validación, guardado, cambios de estado, historial y rutas del sitio. Las microdemostraciones de la portada se ejecutan localmente y no llaman a servicios externos.
+Las pruebas cubren validación, guardado, cambios de estado, historial y rutas del sitio. La portada y el panel se sirven localmente; no llaman a servicios externos salvo la fotografía de Pexels de la portada.
 
 ## Alcance y privacidad
 

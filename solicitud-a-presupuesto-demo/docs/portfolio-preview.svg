@@ -1,69 +1,60 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="590" viewBox="0 0 1200 590" role="img" aria-labelledby="title desc">
-  <title id="title">Vista conceptual de Solicitud a presupuesto</title>
-  <desc id="desc">Una interfaz verde y marfil con solicitudes ficticias, presentada en ordenador y teléfono.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#193d30"/><stop offset="1" stop-color="#315740"/></linearGradient>
-    <linearGradient id="screen" x1="0" x2="1"><stop stop-color="#fbfaf4"/><stop offset="1" stop-color="#f0f1e8"/></linearGradient>
-    <filter id="shadow" x="-.2" y="-.2" width="1.5" height="1.6"><feDropShadow dx="0" dy="18" stdDeviation="17" flood-color="#07180f" flood-opacity=".28"/></filter>
-  </defs>
-  <rect width="1200" height="590" fill="url(#bg)"/>
-  <circle cx="1090" cy="80" r="190" fill="#d3ed75" opacity=".055"/>
-  <circle cx="1040" cy="520" r="250" fill="#d3ed75" opacity=".04"/>
-  <g fill="#cad5c9" font-family="Arial,sans-serif" font-size="12" letter-spacing="3">
-    <text x="72" y="78">PORTFOLIO · PROYECTO DEMOSTRATIVO</text>
-    <text x="74" y="511" font-size="10" letter-spacing="2">DATOS FICTICIOS · INTERFAZ CONCEPTUAL</text>
+  <title id="title">Solicitud a presupuesto: seguimiento sencillo para negocios de servicios</title>
+  <desc id="desc">Vista cálida y sencilla de una lista con consultas ficticias, pensada para pequeños negocios de servicios.</desc>
+  <rect width="1200" height="590" fill="#f4efdf"/>
+  <path d="M0 0h1200v590H0z" fill="#6d5d3b" opacity=".025"/>
+  <circle cx="95" cy="500" r="205" fill="#ebe2cf"/>
+  <g fill="#556047" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">
+    <text x="74" y="82">SURCO · DEMO LOCAL</text>
+    <text x="74" y="527" font-size="10" letter-spacing="1.5">DATOS INVENTADOS · SIN CONEXIONES EXTERNAS</text>
   </g>
-  <g fill="#f7f5ed" font-family="Georgia,serif">
-    <text x="72" y="199" font-size="62">Cada solicitud,</text>
-    <text x="72" y="268" font-size="62" font-style="italic" fill="#d3ed75">en su sitio.</text>
+  <g fill="#322c23" font-family="Georgia,serif">
+    <text x="74" y="195" font-size="57">Lo que tienes</text>
+    <text x="74" y="256" font-size="57">pendiente,</text>
+    <text x="74" y="317" font-size="57" font-style="italic" fill="#a44f35">a la vista.</text>
   </g>
-  <g fill="#d2ddd2" font-family="Arial,sans-serif" font-size="16">
-    <text x="76" y="327">Un flujo sencillo para registrar consultas,</text>
-    <text x="76" y="354">darles seguimiento y mantener cada paso</text>
-    <text x="76" y="381">a la vista.</text>
+  <g fill="#71695d" font-family="Arial,sans-serif" font-size="17">
+    <text x="78" y="373">Anota una llamada, revisa el presupuesto</text>
+    <text x="78" y="401">y recuerda qué toca hacer después.</text>
   </g>
-  <g filter="url(#shadow)">
-    <rect x="435" y="104" width="565" height="347" rx="17" fill="#111c17"/>
-    <rect x="449" y="119" width="537" height="310" rx="5" fill="url(#screen)"/>
-    <rect x="449" y="119" width="537" height="39" rx="5" fill="#fff"/>
-    <text x="470" y="145" fill="#244436" font-family="Arial,sans-serif" font-size="15" font-weight="bold">surco.</text>
-    <text x="710" y="143" fill="#818b81" font-family="Arial,sans-serif" font-size="8" letter-spacing="1">SOLICITUDES　 SERVICIOS　 CONTACTO</text>
-    <rect x="921" y="131" width="42" height="17" rx="8" fill="#e9f0df"/>
-    <text x="932" y="143" fill="#60784e" font-family="Arial,sans-serif" font-size="8" font-weight="bold">DEMO</text>
-    <text x="480" y="188" fill="#838d81" font-family="Arial,sans-serif" font-size="8" letter-spacing="1.4">INSTALACIONES · REFORMAS</text>
-    <text x="480" y="224" fill="#25352c" font-family="Georgia,serif" font-size="32">Cada solicitud,</text>
-    <text x="480" y="256" fill="#5e7d4e" font-family="Georgia,serif" font-size="32" font-style="italic">en su sitio.</text>
-    <rect x="480" y="278" width="93" height="40" rx="4" fill="#eaf0e0"/>
-    <text x="493" y="294" fill="#7c8975" font-family="Arial,sans-serif" font-size="7" letter-spacing=".7">ABIERTAS</text>
-    <text x="493" y="310" fill="#2a4735" font-family="Arial,sans-serif" font-size="15" font-weight="bold">04</text>
-    <rect x="581" y="278" width="112" height="40" rx="4" fill="#f4eee5"/>
-    <text x="594" y="294" fill="#8b826f" font-family="Arial,sans-serif" font-size="7" letter-spacing=".7">EN REVISIÓN</text>
-    <text x="594" y="310" fill="#775d3c" font-family="Arial,sans-serif" font-size="15" font-weight="bold">01</text>
-    <g font-family="Arial,sans-serif" font-size="9">
-      <rect x="480" y="329" width="475" height="35" fill="#fff"/><text x="493" y="350" fill="#39473b">Alex Ejemplo</text><text x="650" y="350" fill="#7f8a7f">Climatización · Dos Hermanas</text><text x="866" y="350" fill="#668153">NUEVA</text>
-      <rect x="480" y="364" width="475" height="35" fill="#fff"/><text x="493" y="385" fill="#39473b">Sam Muestra</text><text x="650" y="385" fill="#7f8a7f">Reforma · Montequinto</text><text x="850" y="385" fill="#a17f54">EN REVISIÓN</text>
-    </g>
-    <path d="M665 451h105l20 42H645z" fill="#87938a"/>
-    <path d="M625 491h185q15 0 15 7t-15 7H625q-15 0-15-7t15-7" fill="#b9c3ba"/>
-  </g>
-  <g filter="url(#shadow)">
-    <rect x="938" y="272" width="177" height="278" rx="28" fill="#101a15" stroke="#627167" stroke-width="2"/>
-    <rect x="948" y="283" width="157" height="256" rx="19" fill="#fbfaf4"/>
-    <rect x="1001" y="285" width="52" height="12" rx="6" fill="#101a15"/>
-    <text x="962" y="320" fill="#294633" font-family="Arial,sans-serif" font-size="11" font-weight="bold">surco.</text>
-    <text x="962" y="353" fill="#858e83" font-family="Arial,sans-serif" font-size="7" letter-spacing=".8">SOLICITUDES ABIERTAS</text>
-    <text x="962" y="389" fill="#243b2c" font-family="Arial,sans-serif" font-size="34" font-weight="bold">04</text>
-    <path d="M1046 373l10 0-5 12" stroke="#718b59" stroke-width="2" fill="none"/>
-    <rect x="961" y="405" width="130" height="47" rx="5" fill="#fff" stroke="#e9ebe5"/>
-    <circle cx="974" cy="421" r="5" fill="#d9e7c9"/>
-    <text x="985" y="423" fill="#3b483d" font-family="Arial,sans-serif" font-size="8" font-weight="bold">Alex Ejemplo</text>
-    <text x="985" y="438" fill="#879086" font-family="Arial,sans-serif" font-size="7">Climatización · Nueva</text>
-    <rect x="961" y="460" width="130" height="47" rx="5" fill="#fff" stroke="#e9ebe5"/>
-    <circle cx="974" cy="476" r="5" fill="#eddfcc"/>
-    <text x="985" y="478" fill="#3b483d" font-family="Arial,sans-serif" font-size="8" font-weight="bold">Sam Muestra</text>
-    <text x="985" y="493" fill="#879086" font-family="Arial,sans-serif" font-size="7">Reforma · En revisión</text>
-  </g>
-  <rect x="73" y="424" width="224" height="38" rx="3" fill="#d3ed75"/>
-  <text x="92" y="448" fill="#233622" font-family="Arial,sans-serif" font-size="11" font-weight="bold">FORMULARIO → SEGUIMIENTO</text>
-</svg>
+  <rect x="78" y="438" width="203" height="45" fill="#556047"/>
+  <text x="98" y="466" fill="#fffdf6" font-family="Arial,sans-serif" font-size="13" font-weight="700">UNA CONSULTA → UN PASO CLARO</text>
 
+  <rect x="417" y="67" width="710" height="440" fill="#d9cfba"/>
+  <rect x="407" y="57" width="710" height="440" fill="#fffdf6" stroke="#d7cdb9"/>
+  <path d="M407 57h710v61H407z" fill="#ebe2cf"/>
+  <circle cx="433" cy="87" r="5" fill="#a44f35"/>
+  <text x="451" y="92" fill="#322c23" font-family="Georgia,serif" font-size="21" font-weight="700">surco.</text>
+  <text x="1045" y="91" fill="#71695d" font-family="Arial,sans-serif" font-size="10" text-anchor="end" letter-spacing="1">TALLER DE EJEMPLO</text>
+
+  <text x="447" y="155" fill="#71695d" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.4">TU LISTA DE TRABAJO</text>
+  <text x="447" y="193" fill="#322c23" font-family="Georgia,serif" font-size="32">Lo que tienes pendiente</text>
+  <text x="447" y="226" fill="#a44f35" font-family="Georgia,serif" font-size="43">04</text>
+  <text x="499" y="225" fill="#71695d" font-family="Arial,sans-serif" font-size="13">consultas por revisar</text>
+  <rect x="957" y="204" width="123" height="39" fill="#556047"/>
+  <text x="977" y="228" fill="#fffdf6" font-family="Arial,sans-serif" font-size="11" font-weight="700">+ APUNTAR</text>
+
+  <path d="M447 258h630M447 328h630M447 398h630M447 468h630" stroke="#d7cdb9"/>
+  <circle cx="466" cy="292" r="16" fill="#e2e4d7"/>
+  <text x="466" y="297" fill="#556047" font-family="Georgia,serif" font-size="14" text-anchor="middle">M</text>
+  <text x="493" y="287" fill="#322c23" font-family="Arial,sans-serif" font-size="14" font-weight="700">María López</text>
+  <text x="493" y="307" fill="#71695d" font-family="Arial,sans-serif" font-size="11">Fontanería · Bellavista</text>
+  <rect x="916" y="280" width="140" height="25" fill="#f1f0e5" stroke="#cfd3bf"/>
+  <text x="986" y="297" fill="#556047" font-family="Arial,sans-serif" font-size="9" font-weight="700" text-anchor="middle">POR REVISAR</text>
+
+  <circle cx="466" cy="362" r="16" fill="#f0dfd1"/>
+  <text x="466" y="367" fill="#a44f35" font-family="Georgia,serif" font-size="14" text-anchor="middle">J</text>
+  <text x="493" y="357" fill="#322c23" font-family="Arial,sans-serif" font-size="14" font-weight="700">Javier Ruiz</text>
+  <text x="493" y="377" fill="#71695d" font-family="Arial,sans-serif" font-size="11">Reforma · Dos Hermanas</text>
+  <rect x="916" y="350" width="140" height="25" fill="#f8efe2" stroke="#dfc5a5"/>
+  <text x="986" y="367" fill="#8d5a35" font-family="Arial,sans-serif" font-size="9" font-weight="700" text-anchor="middle">PRESUPUESTO</text>
+
+  <circle cx="466" cy="432" r="16" fill="#e0e5d8"/>
+  <text x="466" y="437" fill="#556047" font-family="Georgia,serif" font-size="14" text-anchor="middle">A</text>
+  <text x="493" y="427" fill="#322c23" font-family="Arial,sans-serif" font-size="14" font-weight="700">Ana Martín</text>
+  <text x="493" y="447" fill="#71695d" font-family="Arial,sans-serif" font-size="11">Electricidad · Sevilla</text>
+  <rect x="916" y="420" width="140" height="25" fill="#f1f0e5" stroke="#cfd3bf"/>
+  <text x="986" y="437" fill="#556047" font-family="Arial,sans-serif" font-size="9" font-weight="700" text-anchor="middle">POR REVISAR</text>
+
+  <text x="447" y="485" fill="#71695d" font-family="Arial,sans-serif" font-size="9" letter-spacing="1">UNA LISTA CORTA · UN SIGUIENTE PASO CLARO</text>
+</svg>
