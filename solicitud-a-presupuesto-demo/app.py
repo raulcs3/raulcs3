@@ -125,7 +125,7 @@ class Handler(BaseHTTPRequestHandler):
         if not target.is_relative_to(PUBLIC.resolve()) or not target.is_file():
             self.send_error(404)
             return
-        content_type = {".html": "text/html; charset=utf-8", ".css": "text/css; charset=utf-8", ".js": "text/javascript; charset=utf-8"}.get(target.suffix, "application/octet-stream")
+        content_type = {".html": "text/html; charset=utf-8", ".css": "text/css; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".svg": "image/svg+xml"}.get(target.suffix, "application/octet-stream")
         raw = target.read_bytes()
         self.send_response(200)
         self.send_header("Content-Type", content_type)
