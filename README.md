@@ -5,6 +5,8 @@ Perfil técnico orientado a resolver problemas de usuarios y sistemas. En mis pr
 
 ## Proyecto destacado: Solicitud a presupuesto
 
+**[Probar demo interactiva](https://raulcs3.github.io/raulcs3/)** · [Ver código e instrucciones](https://github.com/raulcs3/raulcs3/tree/main/solicitud-a-presupuesto-demo)
+
 Demo local para que pequeños negocios de servicios e instalaciones anoten consultas, revisen presupuestos y recuerden el siguiente paso. Las tres vistas muestran la misma experiencia en ordenador y móvil.
 
 <p align="center">
