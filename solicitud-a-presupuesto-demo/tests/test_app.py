@@ -40,7 +40,11 @@ class DemoTests(unittest.TestCase):
                         self.assertEqual(response.status, 200)
                         self.assertIn("id=\"request-form\"", old_demo)
                         self.assertIn("href=\"demo.css\"", old_demo)
-                    for asset in ("/styles.css", "/site.js", "/demo.css", "/demo.js", "/images/demo-01-lista.svg"):
+                    with urlopen(base + "/climacontrol/index.html") as response:
+                        climate_home = response.read().decode("utf-8")
+                        self.assertEqual(response.status, 200)
+                        self.assertIn('src="app.js"', climate_home)
+                    for asset in ("/styles.css", "/site.js", "/demo.css", "/demo.js", "/images/demo-01-lista.svg", "/climacontrol/app.css", "/climacontrol/app.js"):
                         with urlopen(base + asset) as response:
                             self.assertEqual(response.status, 200, asset)
                             if asset.endswith(".svg"):
