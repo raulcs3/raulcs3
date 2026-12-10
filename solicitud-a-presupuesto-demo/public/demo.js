@@ -140,4 +140,144 @@ $("#request-form").addEventListener("submit", event => {
   render();
   window.setTimeout(() => setFormOpen(false), 350);
 });
+
+const assistantChat = $("#assistant-chat");
+const assistantChoices = $("#assistant-options");
+const assistantForm = $("#assistant-form");
+const assistantDraft = {};
+let assistantStage = "service";
+const assistantMessage = (text, who = "assistant") => {
+  const bubble = document.createElement("p");
+  bubble.className = "chat-bubble " + (who === "user" ? "user-bubble" : "assistant-bubble");
+  bubble.textContent = text;
+  assistantChat.append(bubble);
+  assistantChat.scrollTop = assistantChat.scrollHeight;
+};
+const clearAssistantControls = () => {
+  assistantChoices.replaceChildren();
+  assistantForm.hidden = true;
+};
+const setAssistantChoices = (prompt, options) => {
+  assistantMessage(prompt);
+  assistantChoices.replaceChildren();
+  assistantChoices.hidden = false;
+  options.forEach((value) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.textContent = value;
+    button.addEventListener("click", () => handleAssistantChoice(value));
+    assistantChoices.append(button);
+  });
+};
+const setAssistantInput = (prompt, key, placeholder, hint = "") => {
+  assistantMessage(prompt);
+  assistantChoices.replaceChildren();
+  assistantChoices.hidden = true;
+  assistantForm.hidden = false;
+  assistantForm.dataset.key = key;
+  $("#assistant-label").textContent = prompt;
+  $("#assistant-input").placeholder = placeholder;
+  $("#assistant-input").value = "";
+  $("#assistant-hint").textContent = hint;
+  $("#assistant-input").focus();
+};
+const handleAssistantChoice = (value) => {
+  assistantMessage(value, "user");
+  clearAssistantControls();
+  if (assistantStage === "service") {
+    assistantDraft.service = value;
+    assistantStage = "area";
+    setAssistantInput("¿En qué municipio o zona es el trabajo?", "area", "Ej. Dos Hermanas", "Escribe un municipio ficticio.");
+  } else if (assistantStage === "urgency") {
+    assistantDraft.urgency = value;
+    assistantStage = "name";
+    setAssistantInput("¿Qué nombre inventado ponemos en la solicitud?", "name", "Ej. Cliente de prueba", "No introduzcas nombres reales.");
+  }
+};
+const nextAssistantStep = (key, value) => {
+  assistantDraft[key] = value;
+  assistantMessage(value, "user");
+  if (key === "area") {
+    assistantStage = "description";
+    setAssistantInput("¿Qué necesita? Cuéntamelo en una frase.", "description", "Ej. Revisar una instalación de ejemplo.", "No incluyas teléfonos, direcciones ni datos reales.");
+  } else if (key === "description") {
+    assistantStage = "urgency";
+    setAssistantChoices("¿Cuándo conviene retomarlo?", ["Lo antes posible", "En unos días", "Sin prisa"]);
+  } else if (key === "name") {
+    assistantStage = "contact";
+    setAssistantInput("Añade un contacto inventado para completar el ejemplo.", "contact", "Ej. demo@example.invalid", "Usa un email .invalid o teléfono ficticio.");
+  } else if (key === "contact") {
+    finishAssistantDemo();
+  }
+};
+const followUpForUrgency = (urgency) => {
+  if (urgency === "Sin prisa") return "";
+  const date = new Date();
+  if (urgency === "En unos días") date.setDate(date.getDate() + 3);
+  return date.toISOString().slice(0, 10);
+};
+const finishAssistantDemo = () => {
+  const now = new Date().toISOString();
+  const request = {
+    id: "demo-" + Date.now(),
+    name: assistantDraft.name,
+    contact: assistantDraft.contact,
+    service: assistantDraft.service,
+    area: assistantDraft.area,
+    description: assistantDraft.description,
+    status: "Por revisar",
+    createdAt: now,
+    updatedAt: now,
+    followUp: followUpForUrgency(assistantDraft.urgency),
+    notes: [{ text: "Prioridad indicada en la demo: " + assistantDraft.urgency + ". Revisar antes de responder.", at: now }],
+    history: [{ status: "Por revisar", at: now }]
+  };
+  requests.unshift(request);
+  saveRequests();
+  render();
+  assistantStage = "done";
+  assistantChoices.hidden = true;
+  assistantForm.hidden = true;
+  const result = $("#assistant-result");
+  result.hidden = false;
+  result.replaceChildren();
+  const title = document.createElement("strong");
+  title.textContent = "Consulta añadida a la lista";
+  const summary = document.createElement("p");
+  summary.textContent = request.name + " · " + request.service + " · " + request.area + " · " + assistantDraft.urgency;
+  const draftLabel = document.createElement("small");
+  draftLabel.textContent = "BORRADOR PARA REVISAR · NO ENVIADO";
+  const draft = document.createElement("blockquote");
+  draft.textContent = "Hola, " + request.name + ". Hemos recibido tu consulta sobre " + request.service.toLocaleLowerCase("es") + " en " + request.area + ". Una persona revisará los detalles y preparará el siguiente paso. Este mensaje es solo un ejemplo.";
+  const notice = document.createElement("p");
+  notice.textContent = "Siguiente tarea: revisar la solicitud y confirmar si falta algún dato.";
+  const link = document.createElement("a");
+  link.href = "#panel";
+  link.className = "assistant-result-link";
+  link.textContent = "Verla en la lista ↓";
+  link.addEventListener("click", () => { $("#search").value = ""; $("#filter-status").value = ""; render(); });
+  const restart = document.createElement("button");
+  restart.type = "button";
+  restart.textContent = "Probar otra consulta";
+  restart.addEventListener("click", resetAssistant);
+  result.append(title, summary, draftLabel, draft, notice, link, restart);
+};
+const resetAssistant = () => {
+  Object.keys(assistantDraft).forEach(key => delete assistantDraft[key]);
+  assistantStage = "service";
+  assistantChat.replaceChildren();
+  $("#assistant-result").hidden = true;
+  assistantMessage("Hola. Te ayudo a ordenar una consulta de ejemplo. ¿Qué trabajo necesita?");
+  assistantChoices.hidden = false;
+  setAssistantChoices("Elige un tipo de trabajo.", ["Climatización", "Reforma", "Electricidad", "Fontanería", "Otro"]);
+};
+assistantForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+  const key = assistantForm.dataset.key;
+  const value = $("#assistant-input").value.trim();
+  if (value.length < 2) { $("#assistant-input").focus(); return; }
+  nextAssistantStep(key, value);
+});
+setAssistantChoices("Elige un tipo de trabajo.", ["Climatización", "Reforma", "Electricidad", "Fontanería", "Otro"]);
+
 render();
