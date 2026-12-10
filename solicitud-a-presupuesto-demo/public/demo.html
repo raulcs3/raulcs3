@@ -5,16 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f4efdf">
   <meta name="description" content="Demo de un panel sencillo para anotar consultas y seguir presupuestos de un pequeño negocio.">
-  <title>Solicitud a presupuesto · Demo local</title>
-  <link rel="stylesheet" href="/demo.css">
-  <script src="/demo.js" defer></script>
+  <title>Solicitud a presupuesto · Demo interactiva</title>
+  <link rel="stylesheet" href="demo.css">
+  <script src="demo.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#panel">Saltar a las solicitudes</a>
   <header class="topbar">
-    <a class="brand" href="/" aria-label="Surco, volver a la portada"><span class="brand-mark">s.</span><span>surco<small>HERRAMIENTAS PARA EL TRABAJO REAL</small></span></a>
+    <a class="brand" href="index.html" aria-label="Surco, volver a la portada"><span class="brand-mark">s.</span><span>surco<small>HERRAMIENTAS PARA EL TRABAJO REAL</small></span></a>
     <nav aria-label="Navegación principal"><a href="/">Inicio</a><a href="#panel">Solicitudes</a></nav>
-    <span class="demo-label"><i aria-hidden="true"></i> DEMO LOCAL</span>
+    <span class="demo-label"><i aria-hidden="true"></i> DEMO PÚBLICA · SOLO EN TU NAVEGADOR</span>
   </header>
 
   <main>
@@ -24,7 +24,7 @@
         <h1>Lo que tienes<br>pendiente, <em>a la vista.</em></h1>
         <p class="welcome-copy">Anota una llamada o mensaje, y deja claro qué presupuesto falta por revisar. Sin menús complicados.</p>
         <button id="toggle-form" class="button button-primary" type="button">+ Apuntar una consulta</button>
-        <p class="welcome-note">Las consultas se apuntan manualmente. Esta demo no lee WhatsApp ni correo.</p>
+        <p class="welcome-note">Las consultas de prueba se guardan solo en este navegador. No se envían a ningún servidor.</p>
       </div>
       <aside class="welcome-card" aria-label="Resumen del trabajo pendiente">
         <span class="card-kicker">PARA HOY</span>
@@ -67,7 +67,7 @@
       </div>
       <div id="request-list" class="request-list" role="list"></div>
       <div id="empty-state" class="empty-state" hidden>No hay consultas con ese filtro. Prueba «Todas».</div>
-      <p class="list-foot"><span aria-hidden="true">✳</span> Los nombres y trabajos que ves son de ejemplo.</p>
+      <p class="list-foot"><span aria-hidden="true">✳</span> Usa nombres y datos inventados. Todo se guarda solo en este navegador.</p>
     </section>
 
     <section id="detail-shell" class="detail-shell" hidden>
@@ -79,6 +79,6 @@
     </section>
   </main>
 
-  <footer class="footer"><a class="brand" href="/"><span class="brand-mark">s.</span><span>surco<small>SEVILLA · ESPAÑA</small></span></a><p>Demo local · No uses información real.</p><a href="/#proyecto">Volver a la presentación ↑</a></footer>
+  <footer class="footer"><a class="brand" href="/"><span class="brand-mark">s.</span><span>surco<small>SEVILLA · ESPAÑA</small></span></a><p>Demo pública · Datos ficticios. No uses información real.</p><a href="index.html#proyecto">Volver a la presentación ↑</a></footer>
 </body>
 </html>
