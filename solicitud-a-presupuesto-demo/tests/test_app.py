@@ -33,16 +33,18 @@ class DemoTests(unittest.TestCase):
                     with urlopen(base + "/") as response:
                         home = response.read().decode("utf-8")
                         self.assertEqual(response.status, 200)
-                        self.assertIn("surco estudio digital", home)
-                        self.assertIn("/demo.html", home)
+                        self.assertIn("soluciones digitales", home)
+                        self.assertIn("href=\"demo.html\"", home)
                     with urlopen(base + "/demo.html") as response:
                         old_demo = response.read().decode("utf-8")
                         self.assertEqual(response.status, 200)
                         self.assertIn("id=\"request-form\"", old_demo)
-                        self.assertIn("/demo.css", old_demo)
-                    for asset in ("/styles.css", "/site.js", "/demo.css", "/demo.js"):
+                        self.assertIn("href=\"demo.css\"", old_demo)
+                    for asset in ("/styles.css", "/site.js", "/demo.css", "/demo.js", "/images/demo-01-lista.svg"):
                         with urlopen(base + asset) as response:
                             self.assertEqual(response.status, 200, asset)
+                            if asset.endswith(".svg"):
+                                self.assertIn("image/svg+xml", response.headers.get("Content-Type", ""))
                     payload = {"name":"Persona de Prueba", "contact":"demo@example.invalid", "service":"Reforma", "area":"Dos Hermanas", "description":"Solicitud ficticia de prueba", "consent":True}
                     req = Request(base + "/api/requests", data=json.dumps(payload).encode(), headers={"Content-Type":"application/json"}, method="POST")
                     with urlopen(req) as response:
