@@ -33,7 +33,7 @@ class DemoTests(unittest.TestCase):
                     with urlopen(base + "/") as response:
                         home = response.read().decode("utf-8")
                         self.assertEqual(response.status, 200)
-                        self.assertIn("soluciones digitales", home)
+                        self.assertIn("Soluciones digitales", home)
                         self.assertIn("href=\"demo.html\"", home)
                     with urlopen(base + "/demo.html") as response:
                         old_demo = response.read().decode("utf-8")
