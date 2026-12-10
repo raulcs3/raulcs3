@@ -270,9 +270,10 @@ function showChatSummary() {
 }
 function confirmAssistant() {
   const equipment=(assistantDraft.equipment||"").trim();
-  const parts=equipment.split(/\s+/);
-  const brand=equipment==="No lo sé"?"Por confirmar":parts.slice(0,2).join(" ");
-  const model=equipment==="No lo sé"?"Por confirmar":parts.slice(2).join(" ")||"Por confirmar";
+  const knownBrands=["Mitsubishi Electric","Fujitsu General","Fujitsu","Daikin","Panasonic","Samsung","LG","Toshiba","Haier","Hisense","Bosch","Carrier"];
+  const matchedBrand=knownBrands.find(name=>equipment.toLocaleLowerCase("es").startsWith(name.toLocaleLowerCase("es")+" "));
+  const brand=equipment==="No lo sé"?"Por confirmar":matchedBrand||equipment.split(/\s+/)[0];
+  const model=equipment==="No lo sé"?"Por confirmar":equipment.slice(brand.length).trim()||"Por confirmar";
   const alert=createAlert({name:assistantDraft.name,contact:assistantDraft.contact,type:assistantDraft.type,area:assistantDraft.area,brand,model,issue:assistantDraft.issue,urgency:assistantDraft.urgency==="Lo antes posible"?"Hoy":assistantDraft.urgency});
   $("#chat-summary").innerHTML+='<p><b>Aviso creado:</b> ' + esc(clientFor(alert.clientId)?.name||"Cliente de ejemplo") + ' · ' + esc(alert.status) + '</p><button type="button" class="panel-link" data-view="alerts">Abrir en avisos →</button>';
   notify("Solicitud de ejemplo añadida al panel.");
