@@ -181,7 +181,7 @@ a { color: inherit; }
 }
 @media (max-width: 520px) {
   .topbar { gap: 8px; }
-  .top-actions { width: 100%; margin-left: 42px; }
+  .top-actions { width: calc(100% - 42px); margin-left: 42px; }
   .top-actions .new-alert-button { flex: 1; }
   .top-actions .assistant-shortcut { display: block; }
   .metrics-grid { gap: 8px; }
