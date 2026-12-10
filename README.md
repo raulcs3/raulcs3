@@ -1,31 +1,28 @@
 <h1 align="center">Raúl Corral Sánchez</h1>
 <p align="center"><strong>Soporte IT · Cloud Azure · Python e IA local</strong></p>
 
-Perfil técnico orientado a resolver problemas de usuarios y sistemas. En mis proyectos aplico Python, desarrollo web y herramientas de IA local para convertir ideas en prototipos que se pueden probar y revisar.
+Perfil técnico orientado a resolver problemas de usuarios y sistemas. En mis proyectos aplico Python, desarrollo web y herramientas de IA local para crear prototipos claros y comprobables.
 
-## Proyectos
+## Proyecto destacado: Solicitud a presupuesto
 
-### PIXEL AGENTS · En desarrollo
+Demo local para que pequeños negocios de servicios e instalaciones anoten consultas, revisen presupuestos y recuerden el siguiente paso. Las tres vistas muestran la misma experiencia en ordenador y móvil.
 
-Oficina virtual 3D para agentes locales de investigación y creación de contenido sobre criptomonedas. Combina Godot, Python y Ollama; incluye propuestas de cambios de código que una persona revisa antes de aplicarlas.
+<p align="center">
+  <a href="https://github.com/raulcs3/raulcs3/blob/main/solicitud-a-presupuesto-demo/public/images/demo-01-lista.svg"><img src="https://raw.githubusercontent.com/raulcs3/raulcs3/main/solicitud-a-presupuesto-demo/public/images/demo-01-lista.svg" alt="Lista de consultas en PC y móvil" width="32%"></a>
+  <a href="https://github.com/raulcs3/raulcs3/blob/main/solicitud-a-presupuesto-demo/public/images/demo-02-apuntar-consulta.svg"><img src="https://raw.githubusercontent.com/raulcs3/raulcs3/main/solicitud-a-presupuesto-demo/public/images/demo-02-apuntar-consulta.svg" alt="Formulario de consulta en PC y móvil" width="32%"></a>
+  <a href="https://github.com/raulcs3/raulcs3/blob/main/solicitud-a-presupuesto-demo/public/images/demo-03-seguimiento.svg"><img src="https://raw.githubusercontent.com/raulcs3/raulcs3/main/solicitud-a-presupuesto-demo/public/images/demo-03-seguimiento.svg" alt="Seguimiento de una consulta en PC y móvil" width="32%"></a>
+</p>
+<p align="center"><sub>01 · Revisar consultas　 02 · Apuntar una nueva　 03 · Dejar el siguiente paso</sub></p>
+
+**Estado:** prototipo local con datos ficticios; no es un servicio desplegado y no se conecta a WhatsApp, correo ni CRM.
+
+[Ver código e instrucciones](https://github.com/raulcs3/raulcs3/tree/main/solicitud-a-presupuesto-demo)
+
+## Otro proyecto: PIXEL AGENTS
+
+Oficina virtual 3D para agentes locales de investigación y creación de contenido sobre criptomonedas. Combina Godot, Python y Ollama; sigue en desarrollo.
 
 [Ver repositorio y avances](https://github.com/raulcs3/pixel-agents)
-
-### Solicitud a presupuesto · Demo local
-
-<table>
-  <tr>
-    <td width="58%" valign="top">
-      <p>Un prototipo para que pequeños negocios de servicios e instalaciones anoten llamadas y mensajes, revisen presupuestos pendientes y recuerden el siguiente paso.</p>
-      <p><strong>Estado:</strong> demo local con datos ficticios; no se conecta a WhatsApp, correo ni CRM.</p>
-      <p><a href="https://github.com/raulcs3/raulcs3/tree/main/solicitud-a-presupuesto-demo">Ver código e instrucciones</a></p>
-    </td>
-    <td width="42%" valign="top">
-      <a href="https://www.pexels.com/photo/photo-of-man-standing-inside-his-workshop-3811832/"><img src="https://images.pexels.com/photos/3811832/pexels-photo-3811832.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1000" alt="Profesional trabajando en un taller con herramientas" width="100%"></a>
-      <sub>Foto de archivo de Andrea Piacquadio en Pexels; no representa a un cliente.</sub>
-    </td>
-  </tr>
-</table>
 
 ## Tecnologías
 
