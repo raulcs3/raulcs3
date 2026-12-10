@@ -2,7 +2,7 @@
 
 # Solicitud a presupuesto
 
-**Cada solicitud, en su sitio.** Una demo interactiva para que pequeños negocios de servicios e instalaciones anoten consultas y recuerden el siguiente paso.
+**Cada solicitud, en su sitio.** Una demo interactiva de recepción y seguimiento para pequeños negocios de servicios e instalaciones.
 
 <p align="center">
   <img src="public/images/demo-01-lista.svg" alt="Lista de consultas ficticias en PC y móvil" width="32%">
@@ -37,4 +37,4 @@ La versión local con servidor Python sigue disponible para desarrollo. Para ins
 
 ## Tecnologías
 
-HTML semántico, CSS adaptable y JavaScript sin dependencias. La publicación estática utiliza GitHub Pages y GitHub Actions.
+HTML semántico, CSS adaptable y JavaScript sin dependencias. El asistente es una simulación guiada; no usa un modelo de IA ni envía mensajes. La publicación estática utiliza GitHub Pages y GitHub Actions.
