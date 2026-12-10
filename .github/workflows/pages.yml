@@ -37,6 +37,27 @@ jobs:
       - name: Ejecutar pruebas del servidor local
         run: python -m unittest discover -s tests -v
         working-directory: solicitud-a-presupuesto-demo
+      - name: Instalar Chromium para la comprobación de interfaz
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Instalar navegador de prueba
+        run: |
+          npm install --prefix "$RUNNER_TEMP/pw" playwright
+          "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Probar interacción y tamaños de pantalla
+        env:
+          BASE_URL: http://127.0.0.1:8765
+          PLAYWRIGHT_MODULE: ${{ runner.temp }}/pw/node_modules/playwright/index.mjs
+        run: |
+          python -m http.server 8765 --directory solicitud-a-presupuesto-demo/public >/tmp/clima-pages.log 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid" 2>/dev/null || true' EXIT
+          for attempt in {1..20}; do
+            if curl -fsS "$BASE_URL/" >/dev/null; then break; fi
+            sleep 0.5
+          done
+          node solicitud-a-presupuesto-demo/tests/browser-smoke.mjs
       - name: Preparar GitHub Pages
         uses: actions/configure-pages@v5
         with:
