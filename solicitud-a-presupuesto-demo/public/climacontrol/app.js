@@ -325,6 +325,8 @@ $("#app-main").addEventListener("submit",event=>{
   nextChatStep(value);
 });
 $("#modal").addEventListener("click",event=>{
+  const alertLink=event.target.closest("[data-open-alert]");
+  if(alertLink&&$("#modal").open){const id=alertLink.dataset.openAlert;closeModal();openAlert(id);return;}
   if(event.target===event.currentTarget||event.target.closest("[data-close-modal]"))closeModal();
 });
 $("#modal").addEventListener("submit",event=>{
