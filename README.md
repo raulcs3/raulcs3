@@ -1,24 +1,21 @@
-<h1 align="center">Raúl Corral Sánchez</h1>
-<p align="center"><strong>Soluciones digitales · Automatización · IA práctica</strong></p>
+# Raúl Corral Sánchez
 
-Analizo procesos cotidianos y desarrollo herramientas sencillas para pequeños negocios de Dos Hermanas, Sevilla y alrededores. Prototipos claros, datos ficticios y sin afirmar integraciones que aún no existen.
+**Corral Automatización · Procesos comerciales para pymes de instalaciones**
 
-## Portfolio de soluciones
+Desarrollador web en Dos Hermanas, Sevilla. Ayudo a pequeñas empresas a recoger solicitudes, ver qué presupuestos están pendientes y agendar revisiones.
 
-**[Ver portfolio y demostraciones](https://raulcs3.github.io/raulcs3/)**
+[Portfolio](https://raulcs3.github.io/raulcs3/) · [LinkedIn](https://www.linkedin.com/in/ra%C3%BAl-corral-s%C3%A1nchez-152218161/) · [Contacto](mailto:raulmovil24@gmail.com)
 
-- **Surco · recepción y seguimiento:** asistente guiado de muestra, lista de solicitudes, estados y borrador pendiente de revisión.
-- **ClimaControl · operaciones de climatización:** [probar el panel interactivo](https://raulcs3.github.io/raulcs3/climacontrol/).
-- **PIXEL AGENTS:** proyecto personal de agentes locales con Godot, Python y Ollama.
+## Proyectos
 
-## Áreas de trabajo
+| Proyecto | Qué puedes ver |
+|---|---|
+| [**ClimaControl**](https://raulcs3.github.io/raulcs3/climacontrol/) | Demostración interactiva de avisos, recepción guiada y operaciones de climatización. |
+| [**Surco**](https://raulcs3.github.io/raulcs3/) | Prototipo de recepción y seguimiento de solicitudes, con estados y borradores revisables. |
+| [**Pixel Agents**](https://github.com/raulcs3/pixel-agents) | Proyecto personal de agentes locales con Godot, Python y Ollama. |
 
-Automatización de procesos · asistentes web · gestión empresarial sencilla · desarrollo web · soporte IT · cloud Azure · Python · IA local.
+Las demostraciones utilizan datos ficticios. El primer piloto comercial se diseña con la persona que recibe y gestiona las consultas.
 
-## Transparencia
+## Tecnologías
 
-Las demos son prototipos con datos ficticios. No representan clientes ni servicios desplegados y no se conectan a WhatsApp o sistemas empresariales.
-
-## Contacto
-
-<a href="mailto:raulmovil24@gmail.com">Email</a> · <a href="https://linkedin.com/in/raúl-corral-sánchez-152218161/">LinkedIn</a>
+Python · JavaScript · HTML y CSS · PHP · MySQL · Salesforce · Azure · Ollama
