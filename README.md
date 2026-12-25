@@ -23,4 +23,4 @@ Probé **tres prompts y dos modelos en 120 casos ficticios**. Publiqué las 720 
 
 [Explorar las respuestas](https://raulcs3.github.io/Mi-PockeTI/pruebas.html) · [Leer el análisis y reproducir la prueba en Python](https://github.com/raulcs3/Mi-PockeTI/tree/main/evaluacion/contrastes)
 
-Trabajo con **Python, JavaScript, Playwright y Ollama**. También exploro la coordinación de agentes locales en [Pixel Agents](https://github.com/raulcs3/pixel-agents) y la gestión de avisos en [ClimaControl](https://raulcs3.github.io/raulcs3/climacontrol/).
+Trabajo con **Python, JavaScript, Playwright y Ollama**.

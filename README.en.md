@@ -23,4 +23,4 @@ I tested **three prompts and two models on 120 fictional cases**. All 720 decisi
 
 [Explore the responses](https://raulcs3.github.io/Mi-PockeTI/pruebas.html?lang=en) · [Read the analysis and reproduce the test in Python](https://github.com/raulcs3/Mi-PockeTI/blob/main/evaluacion/contrastes/README.en.md)
 
-I work with **Python, JavaScript, Playwright and Ollama**. I also explore local agent coordination in [Pixel Agents](https://github.com/raulcs3/pixel-agents) and service request tracking in [ClimaControl](https://raulcs3.github.io/raulcs3/climacontrol/).
+I work with **Python, JavaScript, Playwright and Ollama**.
