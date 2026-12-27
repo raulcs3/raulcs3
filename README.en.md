@@ -5,7 +5,7 @@ Applied AI for IT support · Prompt engineering · LLM evaluation
 
 [Español](https://github.com/raulcs3) · [LinkedIn](https://www.linkedin.com/in/ra%C3%BAl-corral-s%C3%A1nchez-152218161/) · Dos Hermanas, Seville, Spain
 
-> “I can open the folder, but I can’t save my changes.”
+> “I can open the quote in the shared folder, but I get access denied when I save it.”
 
 The caller has already told me they can get in. Why ask them to check again? I’d rather find out whether they’re having trouble with one file or with everything in the folder.
 
@@ -13,7 +13,7 @@ That’s why I started **[Mi PockeTI](https://github.com/raulcs3/Mi-PockeTI/blob
 
 [![Mi PockeTI on mobile. Guided checks, case history and tools.](https://raw.githubusercontent.com/raulcs3/Mi-PockeTI/main/capturas/portada-en.png)](https://raulcs3.github.io/Mi-PockeTI/en.html)
 
-[**Try a call**](https://raulcs3.github.io/Mi-PockeTI/en.html) · [Watch the 28-second walkthrough](https://raulcs3.github.io/Mi-PockeTI/en.html#video) · [How it works](https://github.com/raulcs3/Mi-PockeTI/blob/main/README.en.md#how-it-works)
+[**Describe a support issue**](https://raulcs3.github.io/Mi-PockeTI/en.html) · [Watch the 28-second walkthrough](https://raulcs3.github.io/Mi-PockeTI/en.html#video) · [How it works](https://github.com/raulcs3/Mi-PockeTI/blob/main/README.en.md#how-it-works)
 
 ## What surprised me about the prompts
 
@@ -22,5 +22,7 @@ I asked Qwen to skip checks the caller had already answered. After I added that 
 I changed how I described the “none of the above” option. When I ran the same cases again with Qwen 3.5 9B, it skipped **8 of 75**. The shortest prompt still got more answers right. I published the individual decisions so you can see where each prompt went wrong.
 
 [**Compare all three prompts**](https://raulcs3.github.io/Mi-PockeTI/pruebas.html?lang=en) · [Reproduce the experiment in Python](https://github.com/raulcs3/Mi-PockeTI/blob/main/evaluacion/contrastes/README.en.md)
+
+[I also tested the app on 50 fresh calls](https://github.com/raulcs3/Mi-PockeTI/blob/main/evaluacion/reserva/README.en.md). It opened the expected guide on 39. I looked at what went wrong on the other 11.
 
 I work with **Python, JavaScript, Playwright and Ollama**. Mi PockeTI is a personal project, independent of Nubentia. I use fictional cases for testing.
