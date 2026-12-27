@@ -23,6 +23,6 @@ Cambié la forma de explicarle cuándo elegir «ninguna de las opciones». Al re
 
 [**Compara los tres prompts**](https://raulcs3.github.io/Mi-PockeTI/pruebas.html) · [Repite el experimento en Python](https://github.com/raulcs3/Mi-PockeTI/tree/main/evaluacion/contrastes)
 
-[También probé la app con 50 frases nuevas](https://github.com/raulcs3/Mi-PockeTI/tree/main/evaluacion/reserva). Acertó con la primera guía en 39. En las otras 11 me interesaba ver qué parte de la llamada había interpretado mal.
+También probé qué guía abre el móvil sin usar IA. Con las mismas [50 llamadas simuladas](https://github.com/raulcs3/Mi-PockeTI/tree/main/evaluacion/rc16), la versión anterior acertó a la primera en 41 y la nueva en 46. Uno de los cuatro fallos fue confundir el espacio de OneDrive con el del ordenador.
 
 Trabajo con **Python, JavaScript, Playwright y Ollama**. Mi PockeTI es un proyecto personal, independiente de Nubentia. Para las pruebas uso casos inventados.

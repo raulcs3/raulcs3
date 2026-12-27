@@ -23,6 +23,6 @@ I changed how I described the “none of the above” option. When I ran the sam
 
 [**Compare all three prompts**](https://raulcs3.github.io/Mi-PockeTI/pruebas.html?lang=en) · [Reproduce the experiment in Python](https://github.com/raulcs3/Mi-PockeTI/blob/main/evaluacion/contrastes/README.en.md)
 
-[I also tested the app on 50 fresh calls](https://github.com/raulcs3/Mi-PockeTI/blob/main/evaluacion/reserva/README.en.md). It opened the expected guide on 39. I looked at what went wrong on the other 11.
+I also tested how the phone picks a guide without AI. On the same [50 simulated calls](https://github.com/raulcs3/Mi-PockeTI/blob/main/evaluacion/rc16/README.en.md), the previous version picked the expected guide 41 times and the new one 46. One miss confused OneDrive storage with local disk space.
 
 I work with **Python, JavaScript, Playwright and Ollama**. Mi PockeTI is a personal project, independent of Nubentia. I use fictional cases for testing.
