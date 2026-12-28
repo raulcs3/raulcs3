@@ -1,6 +1,6 @@
 # Raúl Corral Sánchez
 
-**Técnico de soporte informático N1 en Nubentia**<br>
+**Técnico de soporte informático N1**<br>
 IA aplicada al soporte · Prompt engineering · Evaluación de modelos de lenguaje
 
 [English](https://github.com/raulcs3/raulcs3/blob/main/README.en.md) · [LinkedIn](https://www.linkedin.com/in/ra%C3%BAl-corral-s%C3%A1nchez-152218161/) · Dos Hermanas, Sevilla
